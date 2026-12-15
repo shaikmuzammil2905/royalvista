@@ -234,7 +234,7 @@ export const defaultPortfolio: PortfolioItem[] = [
     title: "Car Exhibition Booth",
     category: "3D Models",
     mediaType: "image",
-    mediaUrl: "/portfolio/car-exhibition-booth.png",
+    mediaUrl: "/portfolio/car-exhibition-booth-thumb.jpg",
     thumbnailUrl: "/portfolio/car-exhibition-booth-thumb.jpg",
     description: "Architectural 3D luxury car showroom & exhibition booth render with purple canopy, miniature vehicles, and lounge setup."
   },

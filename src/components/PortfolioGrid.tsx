@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useRouter } from 'next/navigation';
 import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Play, Eye, Layers, Video, Sparkles, Image as ImageIcon } from 'lucide-react';
@@ -11,6 +12,7 @@ interface PortfolioProps {
 }
 
 export default function PortfolioGrid({ portfolio }: PortfolioProps) {
+  const router = useRouter();
   const [activeCategory, setActiveCategory] = useState<string>('3D Models');
   const [activeSubCategory, setActiveSubCategory] = useState<string>('All');
   const [selectedItem, setSelectedItem] = useState<PortfolioItem | null>(null);
@@ -260,6 +262,8 @@ export default function PortfolioGrid({ portfolio }: PortfolioProps) {
                           top: elementRect - bodyRect - offset,
                           behavior: 'smooth'
                         });
+                      } else {
+                        router.push('/contact');
                       }
                     }}
                     className="w-full sm:w-auto shrink-0 text-center px-5 py-2.5 sm:px-6 sm:py-3 bg-gradient-to-r from-amber-500 to-yellow-400 text-black font-semibold text-[11px] sm:text-xs uppercase tracking-widest rounded-xl hover:shadow-[0_0_20px_rgba(245,158,11,0.4)] transition-all cursor-pointer"
